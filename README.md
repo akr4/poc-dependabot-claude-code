@@ -1,0 +1,1 @@
+Dependabot Version UpdatesのPRをclaude-code-actionでレビューするテスト
